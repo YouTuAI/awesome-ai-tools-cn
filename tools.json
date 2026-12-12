@@ -1,0 +1,6484 @@
+{
+ "site": "AI工具网",
+ "homepage": "https://www.aigongjuwang.cn/",
+ "updated_at": "2026-12-12",
+ "count": 746,
+ "license": "CC BY 4.0（转载需署名并保留来源链接）",
+ "fields": {
+  "cn_access": "国内网络下的可访问性：国内可直连 / 开源可自部署 / 需自备网络条件",
+  "pricing": "档位描述，具体价格与额度以官网为准",
+  "page": "该工具在 AI工具网 的介绍页"
+ },
+ "stats": {
+  "国内可直连": 320,
+  "需自备网络条件": 179,
+  "开源可自部署": 245,
+  "未标注": 2
+ },
+ "tools": [
+  {
+   "id": 972,
+   "name": "文心快码",
+   "url": "https://comate.baidu.com/",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/972",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 973,
+   "name": "讯飞星火编程",
+   "url": "https://xinghuo.xfyun.cn/code",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/973",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 974,
+   "name": "腾讯云 AI 代码助手",
+   "url": "https://cloud.tencent.com/product/acc",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/974",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 975,
+   "name": "华为云 CodeArts",
+   "url": "https://www.huaweicloud.com/product/codearts.html",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/975",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 976,
+   "name": "百度 Comate",
+   "url": "https://comate.baidu.com/zh",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/976",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 202,
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/202",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 205,
+   "name": "Claude Code",
+   "url": "https://claude.com/product/claude-code",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/205",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 816,
+   "name": "OpenAI Codex",
+   "url": "https://openai.com/codex",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/816",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 203,
+   "name": "Cursor",
+   "url": "https://cursor.com",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/203",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 204,
+   "name": "Devin Desktop（原 Windsurf）",
+   "url": "https://devin.ai/desktop",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/204",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 344,
+   "name": "Tabnine",
+   "url": "https://www.tricentis.com/products",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/344",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 347,
+   "name": "Sourcegraph Cody",
+   "url": "https://sourcegraph.com/cody",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/347",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 349,
+   "name": "Cline",
+   "url": "https://cline.bot",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/349"
+  },
+  {
+   "id": 352,
+   "name": "v0.dev",
+   "url": "https://v0.app/",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/352",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 353,
+   "name": "Bolt.new",
+   "url": "https://bolt.new",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/353",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 354,
+   "name": "Lovable",
+   "url": "https://lovable.dev",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/354",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 355,
+   "name": "Replit",
+   "url": "https://replit.com",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/355",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 357,
+   "name": "Blackbox AI",
+   "url": "https://www.blackbox.ai",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/357",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 544,
+   "name": "Gophernotes",
+   "url": "https://github.com/gopherdata/gophernotes",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/544"
+  },
+  {
+   "id": 588,
+   "name": "Reloadium",
+   "url": "https://github.com/reloadware/reloadium",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/588"
+  },
+  {
+   "id": 880,
+   "name": "Daily",
+   "url": "https://daily.dev",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/880",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 342,
+   "name": "豆包MarsCode",
+   "url": "https://www.marscode.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/342",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 343,
+   "name": "CodeGeeX",
+   "url": "https://codegeex.cn",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/343",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 345,
+   "name": "Bito AI",
+   "url": "https://bito.ai",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/345",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 348,
+   "name": "Continue",
+   "url": "https://continue.dev",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/348",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 350,
+   "name": "Aider",
+   "url": "https://aider.chat",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/350"
+  },
+  {
+   "id": 351,
+   "name": "Supermaven",
+   "url": "https://supermaven.com",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/351",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 356,
+   "name": "Phind",
+   "url": "https://www.phind.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/356",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 358,
+   "name": "Devin",
+   "url": "https://devin.ai/",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/358",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 384,
+   "name": "Claude Mem",
+   "url": "https://cmem.ai/",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/384",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 385,
+   "name": "Openhands",
+   "url": "https://openhands.dev",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/385",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 407,
+   "name": "Repomix",
+   "url": "https://repomix.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/407",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 440,
+   "name": "Tensorzero",
+   "url": "https://tensorzero.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/440",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 455,
+   "name": "Inference",
+   "url": "https://inference.readthedocs.io",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/455",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 471,
+   "name": "Opencommit",
+   "url": "https://www.npmjs.com/package/opencommit",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/471",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 506,
+   "name": "Potpie",
+   "url": "https://potpie.ai",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/506"
+  },
+  {
+   "id": 530,
+   "name": "Openmemory",
+   "url": "https://openmemory.cavira.app",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/530",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 531,
+   "name": "Oracle AI Developer Hub",
+   "url": "https://oracle-devrel.github.io/oracle-ai-developer-hub/",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/531"
+  },
+  {
+   "id": 559,
+   "name": "Twinny",
+   "url": "https://twinny.dev",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/559",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 562,
+   "name": "Incubator Kie Optaplanner",
+   "url": "https://www.optaplanner.org",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/562"
+  },
+  {
+   "id": 632,
+   "name": "Apiauto",
+   "url": "http://apijson.cn/api",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/632",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 665,
+   "name": "Py Gpt",
+   "url": "https://pygpt.net",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/665",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 683,
+   "name": "Timefold Solver",
+   "url": "https://timefold.ai/solver",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/683",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 696,
+   "name": "Enterprise",
+   "url": "https://github.com/joaomilho/Enterprise",
+   "category": "编程工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/696"
+  },
+  {
+   "id": 732,
+   "name": "Devops AI Guidelines",
+   "url": "https://versusincident.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/732",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 734,
+   "name": "Transfusion Pytorch",
+   "url": "https://github.com/lucidrains/transfusion-pytorch",
+   "category": "编程工具",
+   "cn_access": "未标注",
+   "page": "https://www.aigongjuwang.cn/tool/734"
+  },
+  {
+   "id": 340,
+   "name": "通义灵码",
+   "url": "https://lingma.aliyun.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/340",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 346,
+   "name": "Amazon CodeWhisperer",
+   "url": "https://aws.amazon.com/codewhisperer",
+   "category": "编程工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/346",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1132,
+   "name": "KelvinAI",
+   "url": "https://kelvinai.ai/",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1132",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1296,
+   "name": "ergo ai",
+   "url": "https://ergoaimodel.com",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1296",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1327,
+   "name": "Macswarm",
+   "url": "https://macswarm.com/",
+   "category": "编程工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1327",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 207,
+   "name": "vLLM",
+   "url": "https://github.com/vllm-project/vllm",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/207"
+  },
+  {
+   "id": 209,
+   "name": "TensorRT-LLM",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/209"
+  },
+  {
+   "id": 210,
+   "name": "SGLang",
+   "url": "https://github.com/sgl-project/sglang",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/210"
+  },
+  {
+   "id": 411,
+   "name": "Ncnn",
+   "url": "https://github.com/Tencent/ncnn",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/411"
+  },
+  {
+   "id": 211,
+   "name": "Mooncake/LMCache",
+   "url": "https://github.com/kvcache-ai/Mooncake",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/211"
+  },
+  {
+   "id": 498,
+   "name": "X Transformers",
+   "url": "https://github.com/lucidrains/x-transformers",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/498"
+  },
+  {
+   "id": 528,
+   "name": "Tengine",
+   "url": "https://github.com/OAID/Tengine",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/528"
+  },
+  {
+   "id": 585,
+   "name": "Tract",
+   "url": "https://github.com/sonos/tract",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/585"
+  },
+  {
+   "id": 623,
+   "name": "Tenginekit",
+   "url": "https://github.com/OAID/TengineKit",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/623"
+  },
+  {
+   "id": 627,
+   "name": "Nano Neuron",
+   "url": "https://github.com/trekhleb/nano-neuron",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/627"
+  },
+  {
+   "id": 394,
+   "name": "Spacy",
+   "url": "https://spacy.io",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/394",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 395,
+   "name": "Fairseq",
+   "url": "https://github.com/facebookresearch/fairseq",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/395"
+  },
+  {
+   "id": 406,
+   "name": "Invokeai",
+   "url": "https://invoke-ai.github.io/InvokeAI/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/406",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 408,
+   "name": "Vercel AI SDK",
+   "url": "https://ai-sdk.dev",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/408",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 446,
+   "name": "Wasmedge",
+   "url": "https://WasmEdge.org",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/446"
+  },
+  {
+   "id": 448,
+   "name": "Spring AI Alibaba",
+   "url": "https://java2ai.com",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/448",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 451,
+   "name": "Sonnet",
+   "url": "https://sonnet.dev/",
+   "category": "框架与库",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/451",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 453,
+   "name": "Cai",
+   "url": "https://cybersecurityrobotics.com/research/cai-bug-bounty-cybersecurity-ai/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/453",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 463,
+   "name": "Caffe2",
+   "url": "https://caffe2.ai",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/463"
+  },
+  {
+   "id": 464,
+   "name": "Optimate",
+   "url": "https://www.nebuly.com/",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/464"
+  },
+  {
+   "id": 465,
+   "name": "Rig",
+   "url": "https://rig.rs",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/465"
+  },
+  {
+   "id": 468,
+   "name": "Stanza",
+   "url": "https://stanfordnlp.github.io/stanza/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/468",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 476,
+   "name": "Flower",
+   "url": "https://flower.ai",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/476"
+  },
+  {
+   "id": 480,
+   "name": "Deeppavlov",
+   "url": "https://deeppavlov.ai",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/480",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 483,
+   "name": "Postgresml",
+   "url": "https://postgresml.org",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/483",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 488,
+   "name": "Nupic Legacy",
+   "url": "https://www.apicalintelligence.io/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/488",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 491,
+   "name": "Adversarial Robustness Toolbox",
+   "url": "https://adversarial-robustness-toolbox.readthedocs.io/en/latest/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/491",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 500,
+   "name": "Kserve",
+   "url": "https://kserve.github.io/website/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/500",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 509,
+   "name": "Graph Nets",
+   "url": "https://arxiv.org/abs/1806.01261",
+   "category": "框架与库",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/509",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 545,
+   "name": "Litserve",
+   "url": "https://lightning.ai/docs/litserve",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/545",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 553,
+   "name": "Polyaxon",
+   "url": "https://polyaxon.com",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/553",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 557,
+   "name": "Dreamerv3",
+   "url": "https://danijar.com/dreamerv3",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/557",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 570,
+   "name": "Sail",
+   "url": "https://lakesail.com",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/570",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 576,
+   "name": "Igel",
+   "url": "https://igel.readthedocs.io/en/latest/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/576",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 580,
+   "name": "Shogun",
+   "url": "http://shogun-toolbox.org",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/580",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 582,
+   "name": "Spiceai",
+   "url": "https://spiceai.org/docs",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/582"
+  },
+  {
+   "id": 595,
+   "name": "Easyedit",
+   "url": "https://zjunlp.github.io/project/KnowEdit",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/595",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 600,
+   "name": "Aif360",
+   "url": "https://aif360.res.ibm.com/",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/600"
+  },
+  {
+   "id": 601,
+   "name": "Leptonai",
+   "url": "https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/601",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 605,
+   "name": "Yayi2",
+   "url": "https://github.com/wenge-research/YAYI2",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/605"
+  },
+  {
+   "id": 610,
+   "name": "Pai",
+   "url": "https://openpai.readthedocs.io",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/610",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 624,
+   "name": "Minimind O",
+   "url": "https://jingyaogong.github.io/minimind-o",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/624",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 628,
+   "name": "Fairlearn",
+   "url": "https://fairlearn.org",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/628",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 630,
+   "name": "Turing.Jl",
+   "url": "https://turinglang.org",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/630",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 643,
+   "name": "Diamond",
+   "url": "https://diamond-wm.github.io",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/643",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 646,
+   "name": "Chatgpt.Js",
+   "url": "https://github.com/KudoAI/chatgpt.js",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/646"
+  },
+  {
+   "id": 653,
+   "name": "Raghub",
+   "url": "https://github.com/Andrew-Jang/RAGHub",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/653"
+  },
+  {
+   "id": 664,
+   "name": "Ncrfpp",
+   "url": "https://github.com/jiesutd/NCRFpp",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/664"
+  },
+  {
+   "id": 668,
+   "name": "Spago",
+   "url": "https://github.com/nlpodyssey/spago",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/668"
+  },
+  {
+   "id": 675,
+   "name": "Aix360",
+   "url": "https://aix360.res.ibm.com/",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/675"
+  },
+  {
+   "id": 688,
+   "name": "Antialiased Cnns",
+   "url": "https://richzhang.github.io/antialiased-cnns/",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/688"
+  },
+  {
+   "id": 693,
+   "name": "Talos",
+   "url": "https://autonom.io",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/693",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 695,
+   "name": "Middleware",
+   "url": "https://middlewarehq.com",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/695",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 698,
+   "name": "Imodels",
+   "url": "https://csinva.io/imodels",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/698",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 713,
+   "name": "Pycm",
+   "url": "https://pycm.io",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/713",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 719,
+   "name": "Neuronblocks",
+   "url": "https://github.com/microsoft/NeuronBlocks",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/719"
+  },
+  {
+   "id": 726,
+   "name": "Emojiintelligence",
+   "url": "https://github.com/BilalReffas/EmojiIntelligence",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/726"
+  },
+  {
+   "id": 733,
+   "name": "Di Star",
+   "url": "https://github.com/opendilab/DI-star",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/733"
+  },
+  {
+   "id": 737,
+   "name": "Geneticsharp",
+   "url": "https://github.com/giacomelli/GeneticSharp",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/737"
+  },
+  {
+   "id": 739,
+   "name": "Finetrainers",
+   "url": "https://github.com/huggingface/finetrainers",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/739"
+  },
+  {
+   "id": 765,
+   "name": "Kubetorch",
+   "url": "https://github.com/run-house/kubetorch",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/765"
+  },
+  {
+   "id": 777,
+   "name": "Truss",
+   "url": "https://docs.baseten.co/development/model/overview",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/777",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 778,
+   "name": "Hypergan",
+   "url": "https://github.com/HyperGAN/HyperGAN",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/778"
+  },
+  {
+   "id": 783,
+   "name": "Rtdl",
+   "url": "https://github.com/yandex-research/rtdl",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/783"
+  },
+  {
+   "id": 787,
+   "name": "Evotorch",
+   "url": "https://evotorch.ai",
+   "category": "框架与库",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/787",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 788,
+   "name": "Fairseq2",
+   "url": "https://facebookresearch.github.io/fairseq2/",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/788"
+  },
+  {
+   "id": 799,
+   "name": "Lightmem",
+   "url": "https://github.com/zjunlp/LightMem",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/799"
+  },
+  {
+   "id": 800,
+   "name": "Unireplknet",
+   "url": "https://arxiv.org/abs/2311.15599",
+   "category": "框架与库",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/800"
+  },
+  {
+   "id": 1037,
+   "name": "Microsoft Copilot",
+   "url": "https://copilot.microsoft.com/",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1037",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1051,
+   "name": "TRAE IDE",
+   "url": "https://www.trae.ai/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1051",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 993,
+   "name": "飞书智能伙伴",
+   "url": "https://aily.feishu.cn/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/993",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1052,
+   "name": "QoderWork",
+   "url": "https://qoder.com.cn/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1052",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1040,
+   "name": "讯飞听见",
+   "url": "https://www.iflyrec.com/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1040",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1041,
+   "name": "美图 AI PPT",
+   "url": "https://ai.meitu.com/ppt",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1041",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 77,
+   "name": "Canva Magic Studio",
+   "url": "https://www.canva.com/magic-studio/",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/77",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 927,
+   "name": "WorkBuddy",
+   "url": "https://www.workbuddy.cn",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/927",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 936,
+   "name": "百度文库 AI",
+   "url": "https://wenku.baidu.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/936",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 221,
+   "name": "Gamma",
+   "url": "https://gamma.app",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/221",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 222,
+   "name": "Notion AI",
+   "url": "https://www.notion.com/product/ai",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/222",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 362,
+   "name": "Beautiful.ai",
+   "url": "https://www.beautiful.ai",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/362",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 366,
+   "name": "Otter.ai",
+   "url": "https://otter.ai",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/366",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 367,
+   "name": "Fireflies",
+   "url": "https://fireflies.ai",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/367",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 370,
+   "name": "Taskade",
+   "url": "https://www.taskade.com",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/370",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 371,
+   "name": "Motion",
+   "url": "https://www.usemotion.com",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/371",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 935,
+   "name": "钉钉 AI 助理",
+   "url": "https://www.dingtalk.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/935",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 359,
+   "name": "AiPPT.cn",
+   "url": "https://www.aippt.cn",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/359",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 360,
+   "name": "islide",
+   "url": "https://www.islide.cc",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/360",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 361,
+   "name": "MindShow",
+   "url": "https://www.mindshow.fun",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/361",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 365,
+   "name": "ChatPPT",
+   "url": "https://www.chatppt.cn",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/365",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 368,
+   "name": "Mem",
+   "url": "https://mem.ai",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/368",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 369,
+   "name": "Reflect",
+   "url": "https://reflect.app",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/369",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 374,
+   "name": "Julius AI",
+   "url": "https://julius.ai",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/374",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 377,
+   "name": "FineBI",
+   "url": "https://www.finebi.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/377",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 379,
+   "name": "AI2sql",
+   "url": "https://www.ai2sql.io",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/379",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 372,
+   "name": "ChatBI",
+   "url": "https://www.chatbi.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/372",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 373,
+   "name": "DataGPT",
+   "url": "https://www.datagpt.com",
+   "category": "办公工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/373",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 375,
+   "name": "腾讯问卷AI",
+   "url": "https://wj.qq.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/375",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 376,
+   "name": "百度统计AI",
+   "url": "https://tongji.baidu.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/376",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 959,
+   "name": "Obsidian",
+   "url": "https://obsidian.md",
+   "category": "办公工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/959"
+  },
+  {
+   "id": 966,
+   "name": "无影云电脑",
+   "url": "https://jvs.wuying.aliyun.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/966",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1065,
+   "name": "Doc2X",
+   "url": "https://doc2x.noedgeai.com",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1065",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1095,
+   "name": "PDF to Markdown Converter by MarkItDown",
+   "url": "https://markitdown.tech/pdf-to-markdown",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1095",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1096,
+   "name": "箴研",
+   "url": "https://aistockmind.cn/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1096",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1153,
+   "name": "BerryDeck",
+   "url": "https://berrydeck.cn/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1153"
+  },
+  {
+   "id": 1232,
+   "name": "互动集 - 微信投票、抽奖、问卷与AI创作工具",
+   "url": "https://www.hudongji.com/",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1232",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1339,
+   "name": "即答侠",
+   "url": "https://www.interviewasssistant.com/zh?utm_source=aigongjuwang&utm_medium=social&utm_campaign=promo1204",
+   "category": "办公工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1339",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1056,
+   "name": "纳米 AI 搜索",
+   "url": "https://work.n.cn/",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1056",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1042,
+   "name": "秘塔 AI",
+   "url": "https://metaso.cn/",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1042",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 224,
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai",
+   "category": "搜索工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/224",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 391,
+   "name": "Vane",
+   "url": "https://github.com/ItzCrazyKns/Vane",
+   "category": "搜索工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/391"
+  },
+  {
+   "id": 225,
+   "name": "Genspark",
+   "url": "https://www.genspark.ai",
+   "category": "搜索工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/225",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 226,
+   "name": "Felo",
+   "url": "https://felo.ai",
+   "category": "搜索工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/226",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 466,
+   "name": "R2R",
+   "url": "https://github.com/SciPhi-AI/R2R",
+   "category": "搜索工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/466"
+  },
+  {
+   "id": 512,
+   "name": "Kaolin",
+   "url": "https://github.com/NVIDIAGameWorks/kaolin",
+   "category": "搜索工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/512"
+  },
+  {
+   "id": 421,
+   "name": "Deepresearch",
+   "url": "https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/421",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 423,
+   "name": "Airsim",
+   "url": "https://microsoft.github.io/AirSim/",
+   "category": "搜索工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/423"
+  },
+  {
+   "id": 433,
+   "name": "Carla",
+   "url": "https://carla.org",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/433",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 554,
+   "name": "Morphik Core",
+   "url": "https://dev.morphik.ai/docs/introduction",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/554",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 608,
+   "name": "Semantica",
+   "url": "https://getsemantica.ai",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/608",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 611,
+   "name": "Hora",
+   "url": "https://horasearch.com/",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/611",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 682,
+   "name": "Vectorchord",
+   "url": "https://docs.vectorchord.ai/vectorchord/getting-started/overview.html",
+   "category": "搜索工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/682"
+  },
+  {
+   "id": 729,
+   "name": "Web Search",
+   "url": "https://hf.co/spaces/felladrin/awesome-ai-web-search",
+   "category": "搜索工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/729",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1222,
+   "name": "Outshone",
+   "url": "https://tryoutshone.com",
+   "category": "搜索工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1222",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 914,
+   "name": "Replicate",
+   "url": "https://replicate.com",
+   "category": "模型社区",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/914",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 198,
+   "name": "Hugging Face",
+   "url": "https://huggingface.co",
+   "category": "模型社区",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/198",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 199,
+   "name": "魔搭社区 ModelScope",
+   "url": "https://modelscope.cn",
+   "category": "模型社区",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/199",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 200,
+   "name": "OpenRouter",
+   "url": "https://openrouter.ai",
+   "category": "模型社区",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/200",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 915,
+   "name": "Together AI",
+   "url": "https://www.together.ai",
+   "category": "模型社区",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/915",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 201,
+   "name": "昇腾",
+   "url": "https://www.hiascend.com",
+   "category": "模型社区",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/201",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1102,
+   "name": "巨浪 AI",
+   "url": "https://jvlangai.com/models",
+   "category": "模型社区",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1102",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 398,
+   "name": "Jobs Applier AI Agent Aihawk",
+   "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk/wiki",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/398"
+  },
+  {
+   "id": 420,
+   "name": "Owl",
+   "url": "https://github.com/camel-ai/owl",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/420"
+  },
+  {
+   "id": 212,
+   "name": "Dify",
+   "url": "https://dify.ai",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/212"
+  },
+  {
+   "id": 213,
+   "name": "Coze (扣子)",
+   "url": "https://www.coze.cn",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/213",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 214,
+   "name": "LangGraph",
+   "url": "https://langchain.com/langgraph",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/214"
+  },
+  {
+   "id": 215,
+   "name": "n8n",
+   "url": "https://n8n.io",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/215"
+  },
+  {
+   "id": 571,
+   "name": "Reflexion",
+   "url": "https://github.com/noahshinn/reflexion",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/571"
+  },
+  {
+   "id": 594,
+   "name": "Mini Agi",
+   "url": "https://github.com/muellerberndt/mini-agi",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/594"
+  },
+  {
+   "id": 380,
+   "name": "Autogpt",
+   "url": "https://agpt.co",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/380",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 387,
+   "name": "Flowise",
+   "url": "https://flowiseai.com",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/387"
+  },
+  {
+   "id": 399,
+   "name": "Sim",
+   "url": "https://www.sim.ai",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/399",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 400,
+   "name": "Agents",
+   "url": "https://docs.e2b.dev",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/400",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 403,
+   "name": "Semantic Kernel",
+   "url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/403"
+  },
+  {
+   "id": 425,
+   "name": "Superagi",
+   "url": "https://superagi.com/",
+   "category": "智能体",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/425",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 426,
+   "name": "Camel",
+   "url": "https://docs.camel-ai.org/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/426",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 443,
+   "name": "Pocketflow",
+   "url": "https://the-pocket.github.io/PocketFlow/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/443",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 474,
+   "name": "Lab",
+   "url": "https://github.com/google-deepmind/lab",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/474"
+  },
+  {
+   "id": 478,
+   "name": "Swarms",
+   "url": "https://docs.swarms.world",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/478"
+  },
+  {
+   "id": 492,
+   "name": "Atomic Agents",
+   "url": "https://eigenwise.github.io/atomic-agents/",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/492"
+  },
+  {
+   "id": 507,
+   "name": "Holaos",
+   "url": "https://www.holaboss.ai/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/507",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 508,
+   "name": "Sphere SDK",
+   "url": "https://unicity.ai",
+   "category": "智能体",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/508",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 556,
+   "name": "Amazing Python Scripts",
+   "url": "https://amazing-python-scripts.avinashranjan.com",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/556",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 574,
+   "name": "Langgraphjs",
+   "url": "https://docs.langchain.com/oss/javascript/langgraph/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/574",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 581,
+   "name": "Osworld",
+   "url": "https://osworld-v1.xlang.ai/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/581",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 641,
+   "name": "Agentless",
+   "url": "https://github.com/OpenAutoCoder/Agentless",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/641"
+  },
+  {
+   "id": 651,
+   "name": "Langchainrb",
+   "url": "https://rubydoc.info/gems/langchainrb",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/651"
+  },
+  {
+   "id": 662,
+   "name": "Demogpt",
+   "url": "https://github.com/melih-unsal/DemoGPT",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/662"
+  },
+  {
+   "id": 703,
+   "name": "Chatarena",
+   "url": "https://github.com/Farama-Foundation/ChatArena",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/703"
+  },
+  {
+   "id": 704,
+   "name": "Agents 2026",
+   "url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/704"
+  },
+  {
+   "id": 707,
+   "name": "Hivemind",
+   "url": "https://deeplake.ai/hivemind",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/707",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 710,
+   "name": "Mirascope",
+   "url": "https://mirascope.com",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/710",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 714,
+   "name": "Autogroq",
+   "url": "https://autogroq.streamlit.app/",
+   "category": "智能体",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/714",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 715,
+   "name": "Nanoresearch",
+   "url": "https://github.com/OpenRaiser/NanoResearch",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/715"
+  },
+  {
+   "id": 736,
+   "name": "Nlux",
+   "url": "https://docs.nlkit.com/nlux",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/736"
+  },
+  {
+   "id": 755,
+   "name": "Baseai",
+   "url": "https://BaseAI.dev",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/755",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 761,
+   "name": "Language Agents",
+   "url": "https://arxiv.org/abs/2309.02427",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/761",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 786,
+   "name": "Hexabot",
+   "url": "https://docs.hexabot.ai",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/786",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 791,
+   "name": "Skillnet",
+   "url": "https://skillnet.openkg.cn/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/791",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 807,
+   "name": "Redtail",
+   "url": "https://github.com/NVIDIA-AI-IOT/redtail",
+   "category": "智能体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/807"
+  },
+  {
+   "id": 1070,
+   "name": "小蓝助手 Blue（BlueDoAI）",
+   "url": "https://www.bluedoai.com/legal/product-overview/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1070",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1074,
+   "name": "HOL Guard",
+   "url": "https://hol.org/guard",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1074",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1206,
+   "name": "TinyCommand",
+   "url": "https://tinycommand.com/",
+   "category": "智能体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1206",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 986,
+   "name": "即梦 AI",
+   "url": "https://jimeng.jianying.com/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/986",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1007,
+   "name": "Adobe Firefly",
+   "url": "https://firefly.adobe.com/",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1007",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 987,
+   "name": "可灵 AI",
+   "url": "https://klingai.com/app/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/987",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1008,
+   "name": "Leonardo AI",
+   "url": "https://leonardo.ai/",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1008",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 985,
+   "name": "万相 Wan（原通义万相）",
+   "url": "https://wanxiang.aliyun.com/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/985",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1006,
+   "name": "Recraft",
+   "url": "https://www.recraft.ai/",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1006",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1011,
+   "name": "可图 AI",
+   "url": "https://klingai.com/images",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1011",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1012,
+   "name": "LibLib AI",
+   "url": "https://www.liblib.art/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1012",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 270,
+   "name": "Canva",
+   "url": "https://www.canva.com",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/270",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 218,
+   "name": "Ideogram",
+   "url": "https://ideogram.ai",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/218",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 486,
+   "name": "Easypr",
+   "url": "https://github.com/liuruoze/EasyPR",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/486"
+  },
+  {
+   "id": 549,
+   "name": "Stylegan2 Pytorch",
+   "url": "https://github.com/rosinality/stylegan2-pytorch",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/549"
+  },
+  {
+   "id": 217,
+   "name": "FLUX.1",
+   "url": "https://bfl.ai/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/217",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 437,
+   "name": "Generative AI",
+   "url": "https://github.com/steven2358/awesome-generative-ai",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/437"
+  },
+  {
+   "id": 484,
+   "name": "Scikit Opt",
+   "url": "https://scikit-opt.github.io/scikit-opt/#/en/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/484",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 525,
+   "name": "Serenata De Amor",
+   "url": "https://serenata.ai/en",
+   "category": "绘画设计",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/525",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 757,
+   "name": "Flamingo Pytorch",
+   "url": "https://github.com/lucidrains/flamingo-pytorch",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/757"
+  },
+  {
+   "id": 774,
+   "name": "Taranis AI",
+   "url": "https://taranis.ai/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/774",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 785,
+   "name": "Blockchain AI",
+   "url": "https://github.com/steven2358/awesome-blockchain-ai",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/785"
+  },
+  {
+   "id": 794,
+   "name": "AI Programmer",
+   "url": "https://github.com/primaryobjects/AI-Programmer",
+   "category": "绘画设计",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/794"
+  },
+  {
+   "id": 1068,
+   "name": "老鹿批量出图",
+   "url": "https://laolutu.com",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1068",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1135,
+   "name": "Pixocto",
+   "url": "https://pixocto.ai/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1135",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1144,
+   "name": "Wall Art Generator",
+   "url": "https://wallartgenerator.app/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1144",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1152,
+   "name": "Text to GIF - AI文字生成GIF动图工具",
+   "url": "https://texttogif.com/",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1152",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1292,
+   "name": "Try On Up - 在线 AI 虚拟试衣间",
+   "url": "https://tryonup.com",
+   "category": "绘画设计",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1292",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 970,
+   "name": "百度文心助手（原文心一言）",
+   "url": "https://yiyan.baidu.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/970",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 978,
+   "name": "MiniMax",
+   "url": "https://www.minimax.cn/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/978",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 980,
+   "name": "百川智能",
+   "url": "https://www.baichuan-ai.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/980",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 981,
+   "name": "零一万物",
+   "url": "https://www.lingyiwanwu.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/981",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 191,
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "category": "聊天助手",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/191",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 193,
+   "name": "Claude",
+   "url": "https://claude.com",
+   "category": "聊天助手",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/193",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 934,
+   "name": "腾讯混元",
+   "url": "https://hunyuan.tencent.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/934",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 192,
+   "name": "DeepSeek",
+   "url": "https://www.deepseek.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/192",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 196,
+   "name": "Grok",
+   "url": "https://x.ai",
+   "category": "聊天助手",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/196",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 197,
+   "name": "字节豆包",
+   "url": "https://www.doubao.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/197",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 237,
+   "name": "智谱清言",
+   "url": "https://chatglm.cn",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/237",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 938,
+   "name": "阶跃星辰",
+   "url": "https://www.stepfun.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/938",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 292,
+   "name": "天工AI",
+   "url": "https://www.tiangong.cn",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/292",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 427,
+   "name": "Leon",
+   "url": "https://getleon.ai",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/427",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 552,
+   "name": "Olivia",
+   "url": "https://olivia-ai.org",
+   "category": "聊天助手",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/552",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 566,
+   "name": "Vault AI",
+   "url": "https://vault.pash.city",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/566",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 621,
+   "name": "Chat With Gpt",
+   "url": "https://www.chatwithgpt.ai",
+   "category": "聊天助手",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/621"
+  },
+  {
+   "id": 667,
+   "name": "Gptdiscord",
+   "url": "https://github.com/Kav-K/GPTDiscord",
+   "category": "聊天助手",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/667"
+  },
+  {
+   "id": 194,
+   "name": "Kimi（K3）",
+   "url": "https://www.kimi.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/194",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 195,
+   "name": "Gemini",
+   "url": "https://gemini.google.com",
+   "category": "聊天助手",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/195",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 277,
+   "name": "千问 Qwen",
+   "url": "https://tongyi.aliyun.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/277",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 279,
+   "name": "腾讯元宝",
+   "url": "https://yuanbao.tencent.com",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/279",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 291,
+   "name": "讯飞星火",
+   "url": "https://xinghuo.xfyun.cn",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/291",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1369,
+   "name": "星野",
+   "url": "https://www.xingyeai.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1369",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1370,
+   "name": "猫箱",
+   "url": "https://maoxiangai.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1370",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1371,
+   "name": "筑梦岛",
+   "url": "https://www.zhumengdao.com/",
+   "category": "聊天助手",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1371",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 988,
+   "name": "剪映 AI",
+   "url": "https://www.capcut.cn/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/988",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1014,
+   "name": "Luma Dream Machine",
+   "url": "https://lumalabs.ai/dream-machine",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1014",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1018,
+   "name": "Google Veo",
+   "url": "https://deepmind.google/technologies/veo/",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1018",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1019,
+   "name": "海螺 AI",
+   "url": "https://hailuoai.video/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1019",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1020,
+   "name": "Vidu",
+   "url": "https://www.vidu.cn/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1020",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1021,
+   "name": "智谱清影",
+   "url": "https://chatglm.cn/video",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1021",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1048,
+   "name": "怪兽 AI 数字人",
+   "url": "https://www.guaishouai.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1048",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1049,
+   "name": "万兴播爆",
+   "url": "https://virbo-ai.wondershare.cn/home",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1049",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 233,
+   "name": "Runway（原 Runway ML）",
+   "url": "https://runway.com/",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/233",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 240,
+   "name": "InVideo",
+   "url": "https://invideo.io",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/240",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 241,
+   "name": "Fliki",
+   "url": "https://fliki.ai",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/241",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 245,
+   "name": "Lumen5",
+   "url": "https://lumen5.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/245",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 246,
+   "name": "Animoto",
+   "url": "https://animoto.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/246",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 247,
+   "name": "Magisto",
+   "url": "https://www.magisto.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/247",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 248,
+   "name": "FlexClip",
+   "url": "https://www.flexclip.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/248",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 249,
+   "name": "Wave.video",
+   "url": "https://wave.video",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/249",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 251,
+   "name": "Biteable",
+   "url": "https://biteable.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/251",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 253,
+   "name": "Kapwing",
+   "url": "https://www.kapwing.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/253",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 256,
+   "name": "Clipchamp",
+   "url": "https://clipchamp.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/256",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 257,
+   "name": "DaVinci Resolve",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/257",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 258,
+   "name": "Descript",
+   "url": "https://www.descript.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/258",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 259,
+   "name": "VEED.io",
+   "url": "https://www.veed.io",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/259",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 260,
+   "name": "Opus Clip",
+   "url": "https://www.opus.pro",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/260",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 263,
+   "name": "HeyGen",
+   "url": "https://www.heygen.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/263",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 266,
+   "name": "Synthesia",
+   "url": "https://www.synthesia.io",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/266",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 267,
+   "name": "D-ID",
+   "url": "https://www.d-id.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/267",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 242,
+   "name": "Synthesys",
+   "url": "https://synthesys.io",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/242",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 243,
+   "name": "Colossyan",
+   "url": "https://www.colossyan.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/243",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 250,
+   "name": "Typito",
+   "url": "https://typito.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/250",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 252,
+   "name": "Rotor Videos",
+   "url": "https://rotorvideos.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/252",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 470,
+   "name": "Shortgpt",
+   "url": "https://short-gpt-dcs.vercel.app",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/470",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 238,
+   "name": "腾讯混元视频",
+   "url": "https://hunyuan.tencent.com/video",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/238",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 244,
+   "name": "Munch",
+   "url": "https://www.munch.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/244",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 254,
+   "name": "Filmora",
+   "url": "https://filmora.wondershare.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/254",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 264,
+   "name": "硅基智能",
+   "url": "https://www.duix.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/264",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 268,
+   "name": "蝉镜数字人",
+   "url": "https://www.chanjingai.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/268",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 269,
+   "name": "奇妙元",
+   "url": "https://www.wonderfulai.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/269",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 961,
+   "name": "Ytb Transcript",
+   "url": "https://ytbtranscript.com/zh",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/961",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 962,
+   "name": "Video2Jpg",
+   "url": "https://video2jpg.com",
+   "category": "视频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/962",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1085,
+   "name": "framecomet",
+   "url": "https://framecomet.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1085",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1124,
+   "name": "SceneMixer - AI短剧、长剧与电影生成工具",
+   "url": "https://scenemixer.cn/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1124",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1145,
+   "name": "GoMotion AI：从脚本生成视频",
+   "url": "https://gomotionai.net/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1145",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1148,
+   "name": "MuseMate AI音乐视频生成器",
+   "url": "https://musemate.ai",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1148",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1154,
+   "name": "01Router",
+   "url": "https://01router.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1154",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1156,
+   "name": "Video Translate：AI 视频配音翻译",
+   "url": "https://videotranslators.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1156",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1288,
+   "name": "VideoEditor AI",
+   "url": "https://videoeditorai.app",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1288",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1290,
+   "name": "RMBG Video - 视频去背景",
+   "url": "https://rmbgvideo.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1290",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1299,
+   "name": "Image to Video AI — Turn Photos Into Video Free | Yevideo",
+   "url": "https://yevideo.io/image-to-video",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1299",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1302,
+   "name": "AI Nuance Labs — Expressive AI Video, Image & Music Studio | ai nuance",
+   "url": "https://ainuancelabs.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1302",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1306,
+   "name": "Muse Video",
+   "url": "https://freemusevideo.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1306",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1311,
+   "name": "LobbyClip",
+   "url": "https://www.lobbyclip.com/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1311",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1322,
+   "name": "HappyWanGen",
+   "url": "https://happywangen.com",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1322",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1325,
+   "name": "magi2 – 有声AI视频生成器",
+   "url": "https://magi-2-ai.me/",
+   "category": "视频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1325",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 909,
+   "name": "Photoroom",
+   "url": "https://www.photoroom.com",
+   "category": "电商工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/909",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 841,
+   "name": "Marqo",
+   "url": "https://www.marqo.ai/",
+   "category": "电商工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/841"
+  },
+  {
+   "id": 852,
+   "name": "Innoshop",
+   "url": "https://www.innoshop.com",
+   "category": "电商工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/852"
+  },
+  {
+   "id": 910,
+   "name": "Flair AI",
+   "url": "https://flair.ai",
+   "category": "电商工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/910",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 911,
+   "name": "Describely",
+   "url": "https://www.describely.com",
+   "category": "电商工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/911",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 968,
+   "name": "Build or Skip",
+   "url": "https://buildorskip.dev",
+   "category": "电商工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/968",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1227,
+   "name": "美梦AI",
+   "url": "https://www.meimengai.cn/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1227",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1257,
+   "name": "美图设计室",
+   "url": "https://www.designkit.cn/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1257",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1258,
+   "name": "易可图",
+   "url": "https://www.yiketu.com/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1258",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1259,
+   "name": "京东言犀",
+   "url": "https://yanxi.jd.com/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1259",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1260,
+   "name": "卖家精灵",
+   "url": "https://www.sellersprite.com/cn",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1260",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1261,
+   "name": "店小秘",
+   "url": "https://www.dianxiaomi.com/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1261",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1262,
+   "name": "领星 ERP",
+   "url": "https://www.lingxing.com/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1262",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1263,
+   "name": "阿里国际 Accio",
+   "url": "https://www.accio.com/",
+   "category": "电商工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1263",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 469,
+   "name": "Autoscraper",
+   "url": "https://github.com/alirezamika/autoscraper",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/469"
+  },
+  {
+   "id": 626,
+   "name": "Lazynlp",
+   "url": "https://github.com/chiphuyen/lazynlp",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/626"
+  },
+  {
+   "id": 410,
+   "name": "Nautilus Trader",
+   "url": "https://nautilustrader.io",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/410",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 412,
+   "name": "Marimo",
+   "url": "https://marimo.io",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/412"
+  },
+  {
+   "id": 413,
+   "name": "Recommenders",
+   "url": "https://recommenders-team.github.io/recommenders/intro.html",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/413",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 414,
+   "name": "Datasets",
+   "url": "https://huggingface.co/docs/datasets",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/414",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 422,
+   "name": "Gun",
+   "url": "https://gun.eco/docs",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/422",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 444,
+   "name": "Fiftyone",
+   "url": "https://docs.voxel51.com/",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/444"
+  },
+  {
+   "id": 450,
+   "name": "X Anylabeling",
+   "url": "https://xanylabeling.com",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/450",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 460,
+   "name": "Mage AI",
+   "url": "https://www.mage.ai",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/460",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 501,
+   "name": "Daft",
+   "url": "https://daft.ai",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/501",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 502,
+   "name": "Chronos Forecasting",
+   "url": "https://arxiv.org/abs/2510.15821",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/502",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 511,
+   "name": "Gluonts",
+   "url": "https://ts.gluon.ai",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/511",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 521,
+   "name": "Nlpaug",
+   "url": "https://makcedward.github.io/",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/521"
+  },
+  {
+   "id": 533,
+   "name": "Neural Prophet",
+   "url": "https://neuralprophet.com",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/533"
+  },
+  {
+   "id": 543,
+   "name": "Nixtla",
+   "url": "https://www.nixtla.io/docs",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/543",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 548,
+   "name": "Semantic Router",
+   "url": "https://www.aurelio.ai/semantic-router",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/548"
+  },
+  {
+   "id": 564,
+   "name": "Pybroker",
+   "url": "https://www.pybroker.com",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/564",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 587,
+   "name": "Deepnote",
+   "url": "https://deepnote.com/?utm_source=github&utm_medium=github&utm_campaign=github&utm_content=readme_main",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/587",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 602,
+   "name": "Knowledge Graph",
+   "url": "https://robert-mcdermott.medium.com/from-unstructured-text-to-interactive-knowledge-graphs-using-llms-dd02a1f71cd6",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/602",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 636,
+   "name": "Pretzelai",
+   "url": "https://withpretzel.com",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/636",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 649,
+   "name": "Blazingsql",
+   "url": "https://blazingsql.com",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/649"
+  },
+  {
+   "id": 658,
+   "name": "Aialpha",
+   "url": "https://github.com/VivekPa/AIAlpha",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/658"
+  },
+  {
+   "id": 660,
+   "name": "Feathr",
+   "url": "https://join.slack.com/t/feathrai/shared_invite/zt-1ffva5u6v-voq0Us7bbKAw873cEzHOSg",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/660"
+  },
+  {
+   "id": 671,
+   "name": "Intelligent Trading Bot",
+   "url": "https://t.me/intelligent_trading_signals",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/671",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 676,
+   "name": "Datagen",
+   "url": "https://github.com/zi-yue-1129/DATAGEN",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/676"
+  },
+  {
+   "id": 691,
+   "name": "Auto Ml",
+   "url": "https://auto-ml.readthedocs.io",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/691"
+  },
+  {
+   "id": 699,
+   "name": "Pixeltable",
+   "url": "https://docs.pixeltable.com",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/699",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 711,
+   "name": "Deep Finance",
+   "url": "https://github.com/sangyx/deep-finance",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/711"
+  },
+  {
+   "id": 756,
+   "name": "Tdc",
+   "url": "https://tdcommons.ai",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/756",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 768,
+   "name": "Nfstream",
+   "url": "https://www.nfstream.org",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/768"
+  },
+  {
+   "id": 784,
+   "name": "Data Centric AI",
+   "url": "https://github.com/daochenzha/data-centric-AI",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/784"
+  },
+  {
+   "id": 797,
+   "name": "Tab Transformer Pytorch",
+   "url": "https://github.com/lucidrains/tab-transformer-pytorch",
+   "category": "数据工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/797"
+  },
+  {
+   "id": 801,
+   "name": "Lilac",
+   "url": "http://lilacml.com",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/801",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 969,
+   "name": "Tiny Funnel",
+   "url": "https://tiny-funnel.com",
+   "category": "数据工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/969",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1113,
+   "name": "DisconfirmAI",
+   "url": "https://disconfirmai.com/zh",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1113",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1125,
+   "name": "Image to Excel",
+   "url": "https://imagetoexcel.io/",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1125",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1301,
+   "name": "13F.chat",
+   "url": "https://13f.chat/",
+   "category": "数据工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1301"
+  },
+  {
+   "id": 867,
+   "name": "Monai",
+   "url": "https://project-monai.github.io/",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/867"
+  },
+  {
+   "id": 868,
+   "name": "Openmed",
+   "url": "https://openmed.life/",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/868"
+  },
+  {
+   "id": 870,
+   "name": "Open Wearables",
+   "url": "https://openwearables.io/docs",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/870"
+  },
+  {
+   "id": 873,
+   "name": "Rppg Toolbox",
+   "url": "https://arxiv.org/abs/2210.00716",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/873"
+  },
+  {
+   "id": 874,
+   "name": "Wellally Health",
+   "url": "https://www.wellally.tech/",
+   "category": "健康医疗",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/874",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 878,
+   "name": "Bio",
+   "url": "https://bio.valyu.ai",
+   "category": "健康医疗",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/878",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 514,
+   "name": "Sparkyfitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/514"
+  },
+  {
+   "id": 694,
+   "name": "Alphafold2",
+   "url": "https://github.com/lucidrains/alphafold2",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/694"
+  },
+  {
+   "id": 738,
+   "name": "Medsegdiff",
+   "url": "https://github.com/ImprintLab/MedSegDiff",
+   "category": "健康医疗",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/738"
+  },
+  {
+   "id": 967,
+   "name": "Hubble",
+   "url": "https://hubble.ai",
+   "category": "健康医疗",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/967",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1045,
+   "name": "稿定设计 AI",
+   "url": "https://www.gaoding.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1045",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1046,
+   "name": "蝉妈妈",
+   "url": "https://www.chanmama.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1046",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 995,
+   "name": "小红书 AI",
+   "url": "https://www.xiaohongshu.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/995",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1044,
+   "name": "易媒助手",
+   "url": "https://www.yimeizhushou.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1044",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1043,
+   "name": "火兔工具箱",
+   "url": "https://www.huotu8.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1043",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 895,
+   "name": "Last30Days Skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "category": "社交媒体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/895"
+  },
+  {
+   "id": 579,
+   "name": "Aliens Eye",
+   "url": "https://github.com/arxhr007/Aliens_eye",
+   "category": "社交媒体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/579"
+  },
+  {
+   "id": 897,
+   "name": "Redink",
+   "url": "https://redink.top",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/897",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 898,
+   "name": "Trendfinder",
+   "url": "https://github.com/ericciarla/trendFinder",
+   "category": "社交媒体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/898"
+  },
+  {
+   "id": 901,
+   "name": "Social Media Research Skills",
+   "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+   "category": "社交媒体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/901"
+  },
+  {
+   "id": 902,
+   "name": "Locoagent",
+   "url": "https://locoremind.com/blog/locoagent",
+   "category": "社交媒体",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/902",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 905,
+   "name": "Genai For Marketing",
+   "url": "https://cloud.google.com/vertex-ai/",
+   "category": "社交媒体",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/905",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 725,
+   "name": "Obsei",
+   "url": "https://obsei.com/",
+   "category": "社交媒体",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/725",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 906,
+   "name": "Social Push",
+   "url": "https://github.com/jihe520/social-push",
+   "category": "社交媒体",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/906"
+  },
+  {
+   "id": 482,
+   "name": "LLM Scraper",
+   "url": "https://github.com/mishushakov/llm-scraper",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/482"
+  },
+  {
+   "id": 551,
+   "name": "Whatsapp Chatgpt",
+   "url": "https://github.com/askrella/whatsapp-chatgpt",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/551"
+  },
+  {
+   "id": 881,
+   "name": "Voyager",
+   "url": "https://voyager.nagi.fun/en",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/881",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 882,
+   "name": "Mcp",
+   "url": "https://browsermcp.io",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/882"
+  },
+  {
+   "id": 883,
+   "name": "Chatgpt Advanced",
+   "url": "https://webchatgpt.app",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/883",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 885,
+   "name": "Claude Counter",
+   "url": "https://github.com/she-llac/claude-counter",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/885"
+  },
+  {
+   "id": 886,
+   "name": "Openbiliclaw",
+   "url": "https://whiteguo233.github.io/OpenBiliClaw/",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/886"
+  },
+  {
+   "id": 887,
+   "name": "Deepseek Pp",
+   "url": "https://chromewebstore.google.com/detail/deepseek++/kdmpkkahkhdmdhfkdihkopikgcocbpbf?hl=zh-CN&authuser=0",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/887",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 888,
+   "name": "Ai Prompt Genius",
+   "url": "https://aipromptgenius.app/",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/888",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 889,
+   "name": "Mousetooltiptranslator",
+   "url": "https://github.com/ttop32/MouseTooltipTranslator",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/889"
+  },
+  {
+   "id": 890,
+   "name": "Gemma4 Browser Extension",
+   "url": "https://github.com/nico-martin/gemma4-browser-extension",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/890"
+  },
+  {
+   "id": 892,
+   "name": "Ophel",
+   "url": "https://ophel.app",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/892",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 893,
+   "name": "Quick Prompt",
+   "url": "https://quick-prompt.wenyuanw.me/",
+   "category": "浏览器插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/893"
+  },
+  {
+   "id": 894,
+   "name": "Pasteguard",
+   "url": "https://pasteguard.com",
+   "category": "浏览器插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/894",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 445,
+   "name": "Hexstrike AI",
+   "url": "https://www.hexstrike.com/",
+   "category": "浏览器插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/445",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 318,
+   "name": "DALL·E 3",
+   "url": "https://openai.com/dall-e-3",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/318",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 429,
+   "name": "Ml Visuals",
+   "url": "https://github.com/dair-ai/ml-visuals",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/429"
+  },
+  {
+   "id": 442,
+   "name": "Dalle2 Pytorch",
+   "url": "https://github.com/lucidrains/DALLE2-pytorch",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/442"
+  },
+  {
+   "id": 216,
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/216",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 219,
+   "name": "Stable Diffusion",
+   "url": "https://stability.ai",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/219",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 273,
+   "name": "创客贴AI",
+   "url": "https://www.chuangkit.com",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/273",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 274,
+   "name": "图怪兽",
+   "url": "https://www.tuguaishou.com",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/274",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 322,
+   "name": "Artbreeder",
+   "url": "https://www.artbreeder.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/322",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 323,
+   "name": "NightCafe",
+   "url": "https://nightcafe.studio",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/323",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 324,
+   "name": "DreamStudio",
+   "url": "https://dreamstudio.ai",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/324",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 325,
+   "name": "Lexica",
+   "url": "https://lexica.art",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/325",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 326,
+   "name": "Playground AI",
+   "url": "https://playgroundai.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/326",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 327,
+   "name": "Craiyon",
+   "url": "https://www.craiyon.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/327",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 329,
+   "name": "Pixlr",
+   "url": "https://pixlr.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/329",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 330,
+   "name": "Fotor",
+   "url": "https://www.fotor.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/330",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 331,
+   "name": "Remove.bg",
+   "url": "https://www.remove.bg",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/331",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 332,
+   "name": "ClipDrop",
+   "url": "https://clipdrop.co",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/332",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 336,
+   "name": "Pixelcut",
+   "url": "https://www.pixelcut.ai",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/336",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 337,
+   "name": "Cleanup.pictures",
+   "url": "https://cleanup.pictures",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/337",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 338,
+   "name": "Cutout Pro",
+   "url": "https://www.cutout.pro",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/338",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 462,
+   "name": "Imagen Pytorch",
+   "url": "https://github.com/lucidrains/imagen-pytorch",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/462"
+  },
+  {
+   "id": 505,
+   "name": "Dalle Pytorch",
+   "url": "https://github.com/lucidrains/DALLE-pytorch",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/505"
+  },
+  {
+   "id": 532,
+   "name": "Deep Daze",
+   "url": "https://github.com/lucidrains/deep-daze",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/532"
+  },
+  {
+   "id": 561,
+   "name": "Face.Evolve",
+   "url": "https://github.com/ZhaoJ9014/face.evoLVe",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/561"
+  },
+  {
+   "id": 563,
+   "name": "Min Dalle",
+   "url": "https://github.com/kuprel/min-dalle",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/563"
+  },
+  {
+   "id": 573,
+   "name": "Dreambooth Stable Diffusion",
+   "url": "https://github.com/JoePenna/Dreambooth-Stable-Diffusion",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/573"
+  },
+  {
+   "id": 607,
+   "name": "Dalle Playground",
+   "url": "https://github.com/saharmor/dalle-playground",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/607",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 613,
+   "name": "Big Sleep",
+   "url": "https://github.com/lucidrains/big-sleep",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/613"
+  },
+  {
+   "id": 932,
+   "name": "妙鸭相机",
+   "url": "https://www.miaoya.cn/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/932",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 933,
+   "name": "WHEE",
+   "url": "https://www.whee.com",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/933",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 335,
+   "name": "Hama",
+   "url": "https://www.hama.app",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/335",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 383,
+   "name": "Deep Live Cam",
+   "url": "https://deeplivecam.net/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/383",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 393,
+   "name": "Draggan",
+   "url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/393",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 439,
+   "name": "Midjourney Styles And Keywords Reference",
+   "url": "https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/439"
+  },
+  {
+   "id": 441,
+   "name": "Kornia",
+   "url": "https://kornia.readthedocs.io",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/441",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 538,
+   "name": "Segment Geospatial",
+   "url": "https://samgeo.gishub.org",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/538"
+  },
+  {
+   "id": 591,
+   "name": "Handtrack.Js",
+   "url": "https://victordibia.com/handtrack.js/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/591",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 659,
+   "name": "Gigagan Pytorch",
+   "url": "https://github.com/lucidrains/gigagan-pytorch",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/659"
+  },
+  {
+   "id": 673,
+   "name": "Advancedliteratemachinery",
+   "url": "https://github.com/AlibabaResearch/AdvancedLiterateMachinery",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/673"
+  },
+  {
+   "id": 690,
+   "name": "Lightweight Gan",
+   "url": "https://github.com/lucidrains/lightweight-gan",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/690"
+  },
+  {
+   "id": 709,
+   "name": "Lambda Networks",
+   "url": "https://github.com/lucidrains/lambda-networks",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/709"
+  },
+  {
+   "id": 745,
+   "name": "Pytorch Cyclegan",
+   "url": "https://arxiv.org/abs/1703.10593",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/745",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 759,
+   "name": "Dragdiffusion",
+   "url": "https://yujun-shi.github.io/projects/dragdiffusion.html",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/759"
+  },
+  {
+   "id": 770,
+   "name": "Self Attention Cv",
+   "url": "https://theaisummer.com/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/770",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 802,
+   "name": "Pixellib",
+   "url": "https://github.com/ayoolaolafenwa/PixelLib",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/802"
+  },
+  {
+   "id": 808,
+   "name": "Pytorch Pretrained Biggan",
+   "url": "https://github.com/huggingface/pytorch-pretrained-BigGAN",
+   "category": "图像处理",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/808"
+  },
+  {
+   "id": 272,
+   "name": "堆友AI",
+   "url": "https://d.design",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/272",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 334,
+   "name": "美图AI",
+   "url": "https://xiuxiu.web.meitu.com",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/334",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 964,
+   "name": "Splikit",
+   "url": "https://splikit.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/964",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1059,
+   "name": "AI Image Cleaner：在线擦除物体与文字",
+   "url": "https://ai-image-cleaner.com",
+   "category": "图像处理",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1059",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1082,
+   "name": "ColorWillow",
+   "url": "https://colorwillow.com/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1082",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1161,
+   "name": "Reverse Prompt",
+   "url": "https://reverseprompt.art/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1161",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1291,
+   "name": "Unlimited SVG",
+   "url": "https://unlimited-svg.net",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1291",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1300,
+   "name": "ChatGPT Image",
+   "url": "https://chatgptimage.io/",
+   "category": "图像处理",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1300",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1027,
+   "name": "豆包写作",
+   "url": "https://www.doubao.com/writing",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1027",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1023,
+   "name": "Jasper AI",
+   "url": "https://www.jasper.ai/",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1023",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 284,
+   "name": "Grammarly",
+   "url": "https://www.grammarly.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/284",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 281,
+   "name": "Copy.ai",
+   "url": "https://www.copy.ai",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/281",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 282,
+   "name": "Writesonic",
+   "url": "https://writesonic.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/282",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 283,
+   "name": "Rytr",
+   "url": "https://rytr.me",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/283",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 285,
+   "name": "ProWritingAid",
+   "url": "https://prowritingaid.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/285",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 619,
+   "name": "Writingtools",
+   "url": "https://github.com/theJayTea/WritingTools",
+   "category": "写作工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/619"
+  },
+  {
+   "id": 223,
+   "name": "WPS AI",
+   "url": "https://ai.wps.cn",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/223",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 286,
+   "name": "讯飞智文",
+   "url": "https://zhiwen.xfyun.cn",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/286",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 287,
+   "name": "有道云笔记AI",
+   "url": "https://note.youdao.com",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/287",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 952,
+   "name": "QuillBot",
+   "url": "https://quillbot.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/952",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 953,
+   "name": "Wordtune",
+   "url": "https://www.wordtune.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/953",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 954,
+   "name": "秘塔写作猫",
+   "url": "https://xiezuocat.com",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/954",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 955,
+   "name": "火龙果写作",
+   "url": "https://www.mypitaya.com",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/955",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 956,
+   "name": "Sudowrite",
+   "url": "https://www.sudowrite.com",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/956",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 957,
+   "name": "Jenni AI",
+   "url": "https://jenni.ai",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/957",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1099,
+   "name": "Chinese Female Name Generator 中文女孩名字生成器",
+   "url": "https://chinese-name-generator.com/chinese-female-name-generator",
+   "category": "写作工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1099",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1313,
+   "name": "BirthdayWebsite",
+   "url": "https://birthdaywebsite.net/",
+   "category": "写作工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1313",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1054,
+   "name": "Meshy",
+   "url": "https://www.meshy.ai/",
+   "category": "3D建模",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1054",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1053,
+   "name": "Tripo3D",
+   "url": "https://www.tripo3d.ai/",
+   "category": "3D建模",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1053",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1055,
+   "name": "Hyper3D (Rodin)",
+   "url": "https://hyper3d.ai/",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1055",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 830,
+   "name": "Trellis.2",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/830"
+  },
+  {
+   "id": 817,
+   "name": "Hunyuan3D 2",
+   "url": "https://3d.hunyuan.tencent.com/",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/817",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 818,
+   "name": "Trellis",
+   "url": "https://trellis3d.github.io",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/818"
+  },
+  {
+   "id": 819,
+   "name": "Stable Dreamfusion",
+   "url": "https://github.com/ashawkey/stable-dreamfusion",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/819"
+  },
+  {
+   "id": 820,
+   "name": "Dreamgaussian",
+   "url": "https://dreamgaussian.github.io/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/820"
+  },
+  {
+   "id": 823,
+   "name": "Hunyuanworld 1.0",
+   "url": "https://3d.hunyuan.tencent.com/sceneTo3D",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/823",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 824,
+   "name": "Lgm",
+   "url": "https://me.kiui.moe/lgm/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/824"
+  },
+  {
+   "id": 825,
+   "name": "Zero123Plus",
+   "url": "https://github.com/SUDO-AI-3D/zero123plus",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/825"
+  },
+  {
+   "id": 826,
+   "name": "Worldgen",
+   "url": "https://github.com/ZiYang-xie/WorldGen",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/826"
+  },
+  {
+   "id": 828,
+   "name": "Prolificdreamer",
+   "url": "https://ml.cs.tsinghua.edu.cn/prolificdreamer/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/828"
+  },
+  {
+   "id": 829,
+   "name": "Objaverse Xl",
+   "url": "https://objaverse.allenai.org/",
+   "category": "3D建模",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/829",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 831,
+   "name": "Threestudio",
+   "url": "https://github.com/threestudio-project/threestudio",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/831"
+  },
+  {
+   "id": 832,
+   "name": "Mmdetection3D",
+   "url": "https://mmdetection3d.readthedocs.io/en/latest/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/832"
+  },
+  {
+   "id": 833,
+   "name": "Wonder3D",
+   "url": "https://www.xxlong.site/Wonder3D/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/833"
+  },
+  {
+   "id": 834,
+   "name": "Instantmesh",
+   "url": "https://github.com/TencentARC/InstantMesh",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/834"
+  },
+  {
+   "id": 835,
+   "name": "Unique3D",
+   "url": "https://wukailu.github.io/Unique3D/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/835"
+  },
+  {
+   "id": 836,
+   "name": "Dreamcraft3D",
+   "url": "https://mrtornado24.github.io/DreamCraft3D/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/836"
+  },
+  {
+   "id": 837,
+   "name": "3Dcellforge",
+   "url": "https://github.com/huangserva/3DCellForge",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/837"
+  },
+  {
+   "id": 838,
+   "name": "Hy Motion 1.0",
+   "url": "https://hunyuan.tencent.com/motion",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/838",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 839,
+   "name": "Partcrafter",
+   "url": "https://wgsxm.github.io/projects/partcrafter/",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/839"
+  },
+  {
+   "id": 723,
+   "name": "Tsdf Fusion Python",
+   "url": "https://andyzeng.github.io/",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/723",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 771,
+   "name": "Voxformer",
+   "url": "https://github.com/NVlabs/VoxFormer",
+   "category": "3D建模",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/771"
+  },
+  {
+   "id": 1062,
+   "name": "ImageToSTL 照片转3D模型",
+   "url": "https://imagetostl.im/",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1062",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1080,
+   "name": "CADProps Connector",
+   "url": "https://www.cadprops.com/connector/",
+   "category": "3D建模",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1080",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1098,
+   "name": "img2threejs",
+   "url": "https://img2threejs.org",
+   "category": "3D建模",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1098",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 912,
+   "name": "DeepL",
+   "url": "https://www.deepl.com",
+   "category": "翻译工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/912",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 913,
+   "name": "Google 翻译",
+   "url": "https://translate.google.com",
+   "category": "翻译工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/913",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 884,
+   "name": "Comic Translate",
+   "url": "https://comic-translate.com",
+   "category": "翻译工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/884",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 891,
+   "name": "Sokuji",
+   "url": "https://sokuji.kizuna.ai",
+   "category": "翻译工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/891",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 228,
+   "name": "沉浸式翻译",
+   "url": "https://immersive-translate.com",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/228",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1060,
+   "name": "漫画翻译器",
+   "url": "https://www.mangatranslate.com/zh-CN/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1060",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1244,
+   "name": "MangaTranslate",
+   "url": "https://www.mangatranslate.com/zh-CN/manhwa-translator/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1244",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1269,
+   "name": "彩云小译",
+   "url": "https://fanyi.caiyunapp.com/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1269",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1270,
+   "name": "有道翻译",
+   "url": "https://fanyi.youdao.com/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1270",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1271,
+   "name": "腾讯翻译君",
+   "url": "https://fanyi.qq.com/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1271",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1272,
+   "name": "百度翻译",
+   "url": "https://fanyi.baidu.com/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1272",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1273,
+   "name": "阿里翻译",
+   "url": "https://translate.alibaba.com/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1273",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1274,
+   "name": "火山翻译",
+   "url": "https://www.volcengine.com/product/translate",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1274",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1275,
+   "name": "知云文献翻译",
+   "url": "https://www.zhiyunwenxian.cn/",
+   "category": "翻译工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1275",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1276,
+   "name": "CopyTranslator",
+   "url": "https://copytranslator.github.io/",
+   "category": "翻译工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1276"
+  },
+  {
+   "id": 854,
+   "name": "Claude Code Game Studios",
+   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/854"
+  },
+  {
+   "id": 604,
+   "name": "Iamdinosaur",
+   "url": "https://github.com/ivanseidel/IAMDinosaur",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/604"
+  },
+  {
+   "id": 855,
+   "name": "Unity Mcp",
+   "url": "https://coplaydev.github.io/unity-mcp/",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/855"
+  },
+  {
+   "id": 856,
+   "name": "Recastnavigation",
+   "url": "https://recastnav.com/",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/856"
+  },
+  {
+   "id": 858,
+   "name": "Beehave",
+   "url": "https://bitbra.in/beehave",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/858"
+  },
+  {
+   "id": 859,
+   "name": "Spritefusion Pixel Snapper",
+   "url": "https://www.spritefusion.com/pixel-snapper",
+   "category": "游戏开发",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/859",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 861,
+   "name": "Llmunity",
+   "url": "https://undream.ai",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/861"
+  },
+  {
+   "id": 862,
+   "name": "Godot Ai",
+   "url": "https://github.com/hi-godot/godot-ai",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/862"
+  },
+  {
+   "id": 863,
+   "name": "Yuka",
+   "url": "https://mugen87.github.io/yuka/",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/863"
+  },
+  {
+   "id": 454,
+   "name": "Warriorjs",
+   "url": "https://warriorjs.com",
+   "category": "游戏开发",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/454",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 590,
+   "name": "Limboai",
+   "url": "https://limboai.readthedocs.io/",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/590"
+  },
+  {
+   "id": 617,
+   "name": "Poker",
+   "url": "https://www.deepermind-pokerbot.com",
+   "category": "游戏开发",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/617",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 642,
+   "name": "Elf",
+   "url": "https://github.com/facebookresearch/ELF",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/642"
+  },
+  {
+   "id": 678,
+   "name": "Snake",
+   "url": "https://github.com/chynl/snake",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/678"
+  },
+  {
+   "id": 701,
+   "name": "Poker AI",
+   "url": "https://github.com/fedden/poker_ai",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/701"
+  },
+  {
+   "id": 730,
+   "name": "3Dworld",
+   "url": "https://github.com/fegennari/3DWorld",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/730"
+  },
+  {
+   "id": 750,
+   "name": "Gdx AI",
+   "url": "https://github.com/libgdx/gdx-ai",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/750"
+  },
+  {
+   "id": 751,
+   "name": "Game Devtools",
+   "url": "https://yuan-manx.github.io/ai-game-devtools/",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/751"
+  },
+  {
+   "id": 754,
+   "name": "AI Basketball Analysis",
+   "url": "https://ai-basketball-analysis.herokuapp.com/",
+   "category": "游戏开发",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/754",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 795,
+   "name": "Game Datasets",
+   "url": "https://github.com/leomaurodesenv/game-datasets",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/795"
+  },
+  {
+   "id": 798,
+   "name": "Godot 2D Space Game",
+   "url": "https://github.com/gdquest-demos/godot-2d-space-game",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/798"
+  },
+  {
+   "id": 865,
+   "name": "Dotrecast",
+   "url": "https://github.com/ikpil/DotRecast",
+   "category": "游戏开发",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/865"
+  },
+  {
+   "id": 1324,
+   "name": "AI Game Makers – Roblox AI 游戏制作工具",
+   "url": "https://aigamemakers.com/",
+   "category": "游戏开发",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1324",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1032,
+   "name": "Murf AI",
+   "url": "https://murf.ai/",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1032",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1034,
+   "name": "配朵朵",
+   "url": "https://www.peiduoduo.com/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1034",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1035,
+   "name": "酷音网",
+   "url": "https://ai.kuyin.net",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1035",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 255,
+   "name": "剪映配音",
+   "url": "https://www.capcut.com",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/255",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 307,
+   "name": "Bark",
+   "url": "https://github.com/suno-ai/bark",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/307"
+  },
+  {
+   "id": 308,
+   "name": "Coqui TTS",
+   "url": "https://github.com/coqui-ai/TTS",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/308"
+  },
+  {
+   "id": 931,
+   "name": "通义听悟",
+   "url": "https://tingwu.aliyun.com",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/931",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 293,
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/293",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 294,
+   "name": "讯飞配音",
+   "url": "https://peiyin.xunfei.cn/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/294",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 295,
+   "name": "Fish Audio",
+   "url": "https://fish.audio",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/295",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 300,
+   "name": "Resemble AI",
+   "url": "https://www.resemble.ai",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/300",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 301,
+   "name": "Play.ht",
+   "url": "https://play.ht",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/301",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 303,
+   "name": "Speechify",
+   "url": "https://speechify.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/303",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 306,
+   "name": "Lovo.ai",
+   "url": "https://lovo.ai",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/306",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 309,
+   "name": "Suno",
+   "url": "https://suno.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/309",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 310,
+   "name": "Udio",
+   "url": "https://www.udio.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/310",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 315,
+   "name": "Mubert",
+   "url": "https://mubert.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/315",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 316,
+   "name": "AIVA",
+   "url": "https://www.aiva.ai",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/316",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 569,
+   "name": "Musiclm Pytorch",
+   "url": "https://github.com/lucidrains/musiclm-pytorch",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/569"
+  },
+  {
+   "id": 612,
+   "name": "Audiolm Pytorch",
+   "url": "https://github.com/lucidrains/audiolm-pytorch",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/612"
+  },
+  {
+   "id": 296,
+   "name": "魔音工坊",
+   "url": "https://www.moyin.com",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/296",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 297,
+   "name": "TTSMaker",
+   "url": "https://ttsmaker.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/297",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 305,
+   "name": "WellSaid",
+   "url": "https://www.wellsaid.io/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/305",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 311,
+   "name": "海绵音乐",
+   "url": "https://www.haimian.com",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/311",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 314,
+   "name": "StableAudio",
+   "url": "https://stableaudio.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/314",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 485,
+   "name": "Mycroft Core",
+   "url": "https://community.openconversational.ai/",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/485"
+  },
+  {
+   "id": 583,
+   "name": "Elevenlabs Python",
+   "url": "https://elevenlabs.io/docs/api-reference/overview",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/583",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 620,
+   "name": "Whisper",
+   "url": "https://github.com/sindresorhus/awesome-whisper",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/620"
+  },
+  {
+   "id": 640,
+   "name": "Audio Diffusion Pytorch",
+   "url": "https://github.com/archinetai/audio-diffusion-pytorch",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/640"
+  },
+  {
+   "id": 661,
+   "name": "Audio AI Timeline",
+   "url": "https://github.com/archinetai/audio-ai-timeline",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/661"
+  },
+  {
+   "id": 705,
+   "name": "Soundstorm Pytorch",
+   "url": "https://github.com/lucidrains/soundstorm-pytorch",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/705"
+  },
+  {
+   "id": 706,
+   "name": "Birdnet Go",
+   "url": "https://github.com/tphakala/birdnet-go",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/706"
+  },
+  {
+   "id": 742,
+   "name": "Naturalspeech2 Pytorch",
+   "url": "https://github.com/lucidrains/naturalspeech2-pytorch",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/742"
+  },
+  {
+   "id": 744,
+   "name": "Alexapi",
+   "url": "https://github.com/alexa-pi/AlexaPi",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/744"
+  },
+  {
+   "id": 763,
+   "name": "Audio Webui",
+   "url": "https://github.com/gitmylo/audio-webui",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/763"
+  },
+  {
+   "id": 764,
+   "name": "Sincnet",
+   "url": "https://github.com/mravanelli/SincNet",
+   "category": "音频工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/764"
+  },
+  {
+   "id": 792,
+   "name": "Deepaudioclassification",
+   "url": "https://medium.com/@juliendespois/finding-the-genre-of-a-song-with-deep-learning-da8f59a61194#.yhemoyql0",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/792",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 299,
+   "name": "微软Azure TTS",
+   "url": "https://speech.microsoft.com",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/299",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 312,
+   "name": "网易天音",
+   "url": "https://tianyin.music.163.com",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/312",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 313,
+   "name": "讯飞音乐",
+   "url": "https://www.iflytekmusic.com/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/313",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 965,
+   "name": "Silence Remover",
+   "url": "https://silenceremover.net",
+   "category": "音频工具",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/965",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1141,
+   "name": "YourMelody",
+   "url": "https://yourmelody.ai/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1141",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1149,
+   "name": "BestTTS",
+   "url": "https://besttts.org/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1149",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1303,
+   "name": "Audio Twin",
+   "url": "https://audiotwin.si",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1303",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1307,
+   "name": "AIRAP",
+   "url": "https://airap.io",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1307",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1308,
+   "name": "SeedAudio",
+   "url": "https://seedaudio.now",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1308",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1312,
+   "name": "Video2Text",
+   "url": "https://video2text.co/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1312",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1314,
+   "name": "Seed Audio 1.5",
+   "url": "https://seedaudio15.com/",
+   "category": "音频工具",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1314",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 939,
+   "name": "FlowGPT",
+   "url": "https://flowgpt.com",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/939",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 942,
+   "name": "Prompt 提示工程指南",
+   "url": "https://www.promptingguide.ai",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/942",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1281,
+   "name": "Prompt Optimizer",
+   "url": "https://github.com/linshenkx/prompt-optimizer",
+   "category": "提示词",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1281"
+  },
+  {
+   "id": 1282,
+   "name": "LangGPT",
+   "url": "https://github.com/langgptai/LangGPT",
+   "category": "提示词",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1282"
+  },
+  {
+   "id": 940,
+   "name": "PromptBase",
+   "url": "https://promptbase.com",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/940",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 941,
+   "name": "PromptPerfect",
+   "url": "https://promptperfect.jina.ai",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/941",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 381,
+   "name": "Prompts.Chat",
+   "url": "https://prompts.chat",
+   "category": "提示词",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/381"
+  },
+  {
+   "id": 418,
+   "name": "L1B3Rt4S",
+   "url": "https://x.com/elder_plinius",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/418",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 615,
+   "name": "Leaked Gpts",
+   "url": "https://gptcall.net",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/615",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1073,
+   "name": "灵感蜂巢 PromptHive - 中文AI提示词模板库",
+   "url": "https://www.prompt-hive.net/",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1073",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1277,
+   "name": "AI Short",
+   "url": "https://www.aishort.top/",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1277",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1278,
+   "name": "Prompt123",
+   "url": "https://prompt123.cn/",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1278",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1279,
+   "name": "PromptHub",
+   "url": "https://prompthub.xin/",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1279",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1280,
+   "name": "鱼皮 AI 绘图提示词",
+   "url": "https://ai.codefather.cn/painting",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1280",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1283,
+   "name": "OpenNana",
+   "url": "https://opennana.com/awesome-prompt-gallery",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1283",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1284,
+   "name": "Learn Prompting",
+   "url": "https://learnprompting.org/",
+   "category": "提示词",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1284",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1295,
+   "name": "AI效果图排错器",
+   "url": "https://sanhengswang.github.io/design-hotspot/ai-render-fixer/",
+   "category": "提示词",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1295",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 386,
+   "name": "AI For Beginners",
+   "url": "https://github.com/microsoft/AI-For-Beginners",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/386"
+  },
+  {
+   "id": 493,
+   "name": "AI Job Notes",
+   "url": "https://github.com/amusi/AI-Job-Notes",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/493"
+  },
+  {
+   "id": 496,
+   "name": "Swift AI",
+   "url": "https://github.com/Swift-AI/Swift-AI",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/496"
+  },
+  {
+   "id": 503,
+   "name": "Faang Coding Interview Questions",
+   "url": "https://github.com/ombharatiya/FAANG-Coding-Interview-Questions",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/503"
+  },
+  {
+   "id": 519,
+   "name": "Arc Agi",
+   "url": "https://github.com/fchollet/ARC-AGI",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/519"
+  },
+  {
+   "id": 522,
+   "name": "Dm Control",
+   "url": "https://github.com/google-deepmind/dm_control",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/522"
+  },
+  {
+   "id": 618,
+   "name": "Mle Flashcards",
+   "url": "https://github.com/b7leung/MLE-Flashcards",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/618"
+  },
+  {
+   "id": 625,
+   "name": "Deepinterests",
+   "url": "https://github.com/Honlan/DeepInterests",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/625"
+  },
+  {
+   "id": 382,
+   "name": "Llms From Scratch",
+   "url": "https://www.amazon.com/dp/1633437167",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/382",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 389,
+   "name": "Strix",
+   "url": "https://strix.ai",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/389",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 397,
+   "name": "AI Expert Roadmap",
+   "url": "https://i.am.ai/roadmap",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/397",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 404,
+   "name": "Hands On Large Language Models",
+   "url": "https://www.llm-book.com/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/404",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 416,
+   "name": "Onnx",
+   "url": "https://onnx.ai/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/416",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 417,
+   "name": "Dyad",
+   "url": "https://dyad.sh",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/417",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 430,
+   "name": "Artificial Intelligence",
+   "url": "https://github.com/owainlewis/awesome-artificial-intelligence",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/430"
+  },
+  {
+   "id": 435,
+   "name": "Litgpt",
+   "url": "https://lightning.ai",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/435",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 436,
+   "name": "AI Learn",
+   "url": "https://github.com/tangyudi/Ai-Learn",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/436"
+  },
+  {
+   "id": 452,
+   "name": "Computervision Recipes",
+   "url": "https://github.com/microsoft/computervision-recipes",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/452"
+  },
+  {
+   "id": 457,
+   "name": "Ccf Deadlines",
+   "url": "https://ccfddl.com",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/457",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 458,
+   "name": "Collection",
+   "url": "https://www.thataicollection.com/",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/458",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 473,
+   "name": "Tensorlayer",
+   "url": "https://tensorlayerx.com",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/473",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 475,
+   "name": "Maths Cs AI Compendium",
+   "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/475"
+  },
+  {
+   "id": 497,
+   "name": "Deadlines",
+   "url": "https://aideadlin.es",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/497",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 499,
+   "name": "Gorgonia",
+   "url": "https://gorgonia.org/",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/499"
+  },
+  {
+   "id": 513,
+   "name": "Datascience",
+   "url": "https://twitter.com/sreeharierk",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/513",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 516,
+   "name": "Reasoning From Scratch",
+   "url": "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/516",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 518,
+   "name": "Interviews.AI",
+   "url": "https://interviews.ai",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/518",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 526,
+   "name": "Tree Of Thoughts",
+   "url": "https://discord.gg/qUtxnK2NMf",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/526",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 529,
+   "name": "Opensource AI",
+   "url": "https://awesomeosai.com",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/529",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 534,
+   "name": "Genai Showcase",
+   "url": "https://www.mongodb.com/cloud/atlas/register",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/534",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 535,
+   "name": "Algowiki",
+   "url": "https://vikeshtiwari.com",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/535",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 537,
+   "name": "AI Ml Roadmap From Scratch",
+   "url": "https://aadi1011.github.io/AI-ML-Roadmap-from-scratch/",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/537"
+  },
+  {
+   "id": 565,
+   "name": "Data Science Interview Resources",
+   "url": "https://github.com/rbhatia46/Data-Science-Interview-Resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/565"
+  },
+  {
+   "id": 568,
+   "name": "Residency",
+   "url": "https://github.com/dangkhoasdc/awesome-ai-residency",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/568"
+  },
+  {
+   "id": 572,
+   "name": "Data Science Best Resources",
+   "url": "https://github.com/tirthajyoti/Data-science-best-resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/572"
+  },
+  {
+   "id": 584,
+   "name": "Mlss",
+   "url": "https://awesome-mlss.com",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/584",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 589,
+   "name": "Stanford Cs 221 Artificial Intelligence",
+   "url": "https://stanford.edu/~shervine/teaching/cs-221/",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/589",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 597,
+   "name": "Thinc",
+   "url": "https://thinc.ai",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/597",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 606,
+   "name": "Computer Science Resources",
+   "url": "https://github.com/the-akira/Computer-Science-Resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/606"
+  },
+  {
+   "id": 622,
+   "name": "Tech Interview",
+   "url": "https://boostdevs.gitbook.io/ai-tech-interview/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/622",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 638,
+   "name": "Pytorch Cpp",
+   "url": "https://github.com/prabhuomkar/pytorch-cpp",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/638"
+  },
+  {
+   "id": 645,
+   "name": "Humanoid Gym",
+   "url": "https://sites.google.com/view/humanoid-gym/",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/645",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 647,
+   "name": "Evalai",
+   "url": "https://eval.ai",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/647",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 648,
+   "name": "AI 术语库（机器之心，中英对照）",
+   "url": "https://github.com/jiqizhixin/Artificial-Intelligence-Terminology-Database",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/648"
+  },
+  {
+   "id": 656,
+   "name": "Free AI Resources",
+   "url": "https://github.com/mrsaeeddev/free-ai-resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/656"
+  },
+  {
+   "id": 663,
+   "name": "Byol Pytorch",
+   "url": "https://github.com/lucidrains/byol-pytorch",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/663"
+  },
+  {
+   "id": 666,
+   "name": "AI Blocks",
+   "url": "https://mrnothing.github.io/AI-Blocks/index.html",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/666"
+  },
+  {
+   "id": 670,
+   "name": "Lit",
+   "url": "https://github.com/camoverride/lit",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/670"
+  },
+  {
+   "id": 679,
+   "name": "Ai2Thor",
+   "url": "https://ai2thor.allenai.org",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/679",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 685,
+   "name": "Ml Dl",
+   "url": "https://github.com/neomatrix369/awesome-ai-ml-dl",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/685"
+  },
+  {
+   "id": 692,
+   "name": "Metatransformer",
+   "url": "https://arxiv.org/abs/2307.10802",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/692",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 697,
+   "name": "Yt Channels Ds AI Ml Cs",
+   "url": "https://benthecoder.github.io/yt-channels-DS-AI-ML-CS/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/697",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 700,
+   "name": "Zotero AI Butler",
+   "url": "https://github.com/steven-jianhao-li/zotero-AI-Butler/releases",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/700"
+  },
+  {
+   "id": 712,
+   "name": "All Resources",
+   "url": "https://github.com/nivu/ai_all_resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/712"
+  },
+  {
+   "id": 716,
+   "name": "Refinery",
+   "url": "https://www.kern.ai",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/716",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 718,
+   "name": "Mlreef",
+   "url": "https://mlreef.com",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/718",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 721,
+   "name": "Dassl.Pytorch",
+   "url": "https://github.com/KaiyangZhou/Dassl.pytorch",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/721"
+  },
+  {
+   "id": 722,
+   "name": "Ios Ml",
+   "url": "https://alexsosn.github.io/ml/2015/11/05/iOS-ML.html",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/722",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 724,
+   "name": "Aeon",
+   "url": "https://aeon-toolkit.org/",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/724"
+  },
+  {
+   "id": 727,
+   "name": "Offensive AI Compilation",
+   "url": "https://jiep.github.io/offensive-ai-compilation/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/727",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 740,
+   "name": "For Software Engineers",
+   "url": "https://learn.aiforswes.com",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/740",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 747,
+   "name": "Hands On",
+   "url": "https://growtechie.substack.com/",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/747",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 758,
+   "name": "Mememeow",
+   "url": "https://zvv.quest",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/758",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 760,
+   "name": "Xai",
+   "url": "https://ethical.institute/principles.html#commitment-3",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/760",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 762,
+   "name": "mlexpert：Prompt + LangChain 实战课",
+   "url": "https://mlexpert.io",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/762",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 775,
+   "name": "Autodl",
+   "url": "https://atoms.dev/zh",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/775",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 780,
+   "name": "Site For Developers",
+   "url": "https://github.com/currenjin/site-for-developers",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/780"
+  },
+  {
+   "id": 781,
+   "name": "Wififorge",
+   "url": "https://github.com/blackhillsinfosec/WifiForge",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/781"
+  },
+  {
+   "id": 782,
+   "name": "Neural Network Architecture Diagrams",
+   "url": "https://towardsdatascience.com/how-to-easily-draw-neural-network-architecture-diagrams-a6b6138ed875",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/782",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 789,
+   "name": "Openstl",
+   "url": "https://openstl.readthedocs.io/en/latest/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/789",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 790,
+   "name": "Roadmap Docs",
+   "url": "https://www.youtube.com/@StudyMart",
+   "category": "教育学习",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/790",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 796,
+   "name": "Rex Gym",
+   "url": "https://github.com/nicrusso7/rex-gym",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/796"
+  },
+  {
+   "id": 803,
+   "name": "Doyouevenlearn",
+   "url": "https://github.com/BAILOOL/DoYouEvenLearn",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/803"
+  },
+  {
+   "id": 810,
+   "name": "Gdrl",
+   "url": "https://www.manning.com/books/grokking-deep-reinforcement-learning",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/810",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 811,
+   "name": "Gans In Action",
+   "url": "https://github.com/GANs-in-Action/gans-in-action",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/811"
+  },
+  {
+   "id": 812,
+   "name": "Ml For High Schoolers",
+   "url": "https://github.com/kjaisingh/ML-for-High-Schoolers",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/812"
+  },
+  {
+   "id": 813,
+   "name": "Quant Finance Resources",
+   "url": "https://github.com/PyPatel/Quant-Finance-Resources",
+   "category": "教育学习",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/813"
+  },
+  {
+   "id": 1061,
+   "name": "DeepSeekDSH — DeepSeek Harness 独立教程",
+   "url": "https://deepseekdsh.com/zh",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1061",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1321,
+   "name": "NextBeing",
+   "url": "https://nextbeing.ai/",
+   "category": "教育学习",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1321",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 916,
+   "name": "llama.cpp",
+   "url": "https://llama.app",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/916"
+  },
+  {
+   "id": 917,
+   "name": "LocalAI",
+   "url": "https://localai.io",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/917"
+  },
+  {
+   "id": 918,
+   "name": "Open WebUI",
+   "url": "https://openwebui.com",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/918"
+  },
+  {
+   "id": 919,
+   "name": "AnythingLLM",
+   "url": "https://anythingllm.com",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/919"
+  },
+  {
+   "id": 920,
+   "name": "Jan",
+   "url": "https://jan.ai/",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/920"
+  },
+  {
+   "id": 921,
+   "name": "GPT4All",
+   "url": "https://nomic.ai/gpt4all",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/921"
+  },
+  {
+   "id": 922,
+   "name": "Text Generation WebUI",
+   "url": "https://github.com/oobabooga/textgen",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/922"
+  },
+  {
+   "id": 923,
+   "name": "Candle",
+   "url": "https://github.com/huggingface/candle",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/923"
+  },
+  {
+   "id": 924,
+   "name": "llama-cpp-python",
+   "url": "https://llama-cpp-python.readthedocs.io",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/924"
+  },
+  {
+   "id": 925,
+   "name": "LM Studio",
+   "url": "https://lmstudio.ai",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/925"
+  },
+  {
+   "id": 928,
+   "name": "Cherry Studio",
+   "url": "https://www.cherryai.com.cn/",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/928"
+  },
+  {
+   "id": 1297,
+   "name": "MLX",
+   "url": "https://github.com/ml-explore/mlx",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1297",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 208,
+   "name": "Ollama",
+   "url": "https://ollama.com",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/208"
+  },
+  {
+   "id": 926,
+   "name": "PrivateGPT",
+   "url": "https://www.privategpt.io",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/926"
+  },
+  {
+   "id": 1063,
+   "name": "Agenvas",
+   "url": "https://agenvas.com/",
+   "category": "本地部署工具",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1063",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1001,
+   "name": "ComfyUI",
+   "url": "https://www.comfy.org/",
+   "category": "漫剧制作",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/1001"
+  },
+  {
+   "id": 1004,
+   "name": "Pika Labs",
+   "url": "https://pika.art/",
+   "category": "漫剧制作",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1004",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1002,
+   "name": "LTX Video",
+   "url": "https://ltx.io/studio",
+   "category": "漫剧制作",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/1002",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 996,
+   "name": "Pixmax",
+   "url": "https://www.pixmax.cn/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/996",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 997,
+   "name": "小云雀 AI",
+   "url": "https://www.xiaoyunque.ai/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/997",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 998,
+   "name": "Openframe",
+   "url": "https://openframe.ai/",
+   "category": "漫剧制作",
+   "cn_access": "未标注",
+   "page": "https://www.aigongjuwang.cn/tool/998"
+  },
+  {
+   "id": 949,
+   "name": "泡漫",
+   "url": "https://www.popreels.cn",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/949",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 950,
+   "name": "白日梦 AI",
+   "url": "https://aibrm.com",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/950",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 951,
+   "name": "漫影 AI",
+   "url": "https://manyingvip.com",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/951",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 958,
+   "name": "LibTV（哩布TV）",
+   "url": "https://www.liblib.tv",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/958",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1067,
+   "name": "Quicktoon 漫剧工坊",
+   "url": "https://quicktoon.cc",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1067",
+   "pricing": "以付费方案为主"
+  },
+  {
+   "id": 1285,
+   "name": "Seko",
+   "url": "https://seko.sensetime.com/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1285"
+  },
+  {
+   "id": 1286,
+   "name": "爆赞AI",
+   "url": "https://www.baozan.tv/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1286"
+  },
+  {
+   "id": 1287,
+   "name": "AniShort",
+   "url": "https://anishort.cn/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1287"
+  },
+  {
+   "id": 1316,
+   "name": "漫小芽",
+   "url": "https://www.manxiaoya.com/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1316",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1320,
+   "name": "拓元AI",
+   "url": "https://tuoyuanai.com/",
+   "category": "漫剧制作",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1320",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 944,
+   "name": "Playwright MCP",
+   "url": "https://www.npmjs.com/package/@playwright/mcp",
+   "category": "MCP 插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/944"
+  },
+  {
+   "id": 945,
+   "name": "Filesystem MCP",
+   "url": "https://modelcontextprotocol.io",
+   "category": "MCP 插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/945"
+  },
+  {
+   "id": 948,
+   "name": "MCP for Blender",
+   "url": "https://github.com/ahujasid/blender-mcp",
+   "category": "MCP 插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/948"
+  },
+  {
+   "id": 899,
+   "name": "Apify Mcp Server",
+   "url": "https://mcp.apify.com",
+   "category": "MCP 插件",
+   "cn_access": "需自备网络条件",
+   "page": "https://www.aigongjuwang.cn/tool/899",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 946,
+   "name": "Supabase MCP",
+   "url": "https://supabase.com/mcp",
+   "category": "MCP 插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/946"
+  },
+  {
+   "id": 749,
+   "name": "Nocturne Memory",
+   "url": "https://misaligned.top/memory",
+   "category": "MCP 插件",
+   "cn_access": "开源可自部署",
+   "page": "https://www.aigongjuwang.cn/tool/749"
+  },
+  {
+   "id": 1064,
+   "name": "ReadGZH",
+   "url": "https://readgzh.site/",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1064",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1069,
+   "name": "FaviconDL",
+   "url": "https://favicondl.com/",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1069",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1180,
+   "name": "AIHOT MCP",
+   "url": "https://aihot.news/agent?tab=mcp",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1180",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1264,
+   "name": "阿里云百炼",
+   "url": "https://www.aliyun.com/product/bailian",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1264",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1265,
+   "name": "腾讯云 MCP 广场",
+   "url": "https://cloud.tencent.com/developer/mcp",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1265",
+   "pricing": "可免费使用"
+  },
+  {
+   "id": 1266,
+   "name": "火山引擎 MCP",
+   "url": "https://www.volcengine.com/mcp",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1266",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1267,
+   "name": "高德地图 MCP Server",
+   "url": "https://lbs.amap.com/api/mcp-server/summary",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1267",
+   "pricing": "有免费额度"
+  },
+  {
+   "id": 1268,
+   "name": "飞书 MCP",
+   "url": "https://open.feishu.cn/document/mcp",
+   "category": "MCP 插件",
+   "cn_access": "国内可直连",
+   "page": "https://www.aigongjuwang.cn/tool/1268",
+   "pricing": "可免费使用"
+  }
+ ]
+}
